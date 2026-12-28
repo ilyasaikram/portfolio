@@ -2,11 +2,22 @@
   "rewrites": [
     {
       "source": "/wiki",
-      "destination": "https://wiki-origin.ilyasaikram.my.id/wiki"
+      "destination": "https://wiki-proxy.bumiya-s04.workers.dev/wiki"
     },
     {
       "source": "/wiki/:path*",
-      "destination": "https://wiki-origin.ilyasaikram.my.id/wiki/:path*"
+      "destination": "https://wiki-proxy.bumiya-s04.workers.dev/wiki/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/wiki/:path*",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "0"
+        }
+      ]
     }
   ]
 }
