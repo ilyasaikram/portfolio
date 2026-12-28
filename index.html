@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ilyasaikram.my.id</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/favicon/favicon-16x16.png">
+  <link rel="manifest" href="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/favicon/site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+    <svg width="0" height="0" style="position: absolute; z-index: -1;">
+        <filter id="noise-filter" 
+                x="0%" y="0%" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise" />
+                <!-- Tambah ini untuk atur opacity noise: feFlood buat warna dasar noise, lalu opacity -->
+                <feFlood flood-color="gray" flood-opacity="0.4" result="noise-color" /> <!-- flood-opacity di sini atur kekuatan noise (0.0-1.0) -->
+                <feComposite in="noise-color" in2="noise" operator="in" result="colored-noise" />
+                <feBlend in="SourceGraphic" in2="colored-noise" mode="multiply" result="blend" />
+        </filter>
+    </svg> 
+    <svg width="0" height="0" style="position: absolute; z-index: -1;">
+        <filter id="raibow-filter" 
+                x="0%" y="0%" width="100%" height="100%">
+                <feColorMatrix type="hueRotate" values="0">
+                <animate attributeName="values" values="0;360;0" dur="10s" repeatCount="indefinite" />
+                </feColorMatrix>
+        </filter>
+    </svg>
+</head>
+<body>
+<div class="sky">
+    <!-- BOX ABU-ABU UTAMA -->
+    <div class="wrapper">
+        <!-- HEADER -->
+        <div class="header-retro">
+            <!-- UNDER CONSTRUCTION -->
+            <div class="construction">
+                <div class="construction-stripe"></div>
+                <span class="blink">WEBSITE UNDER CONSTRUCTION</span>
+                <div class="construction-stripe"></div>
+            </div>
+            <!-- TITLE -->
+            <h1 class="title">WELCOME TO ILYASAIKRAM.MY.ID</h1>
+            <!-- MARQUEE -->
+            <div class="status-bar">
+                <div class="marquee">
+                Thanks for visiting the website ! Last update: September 1998
+                </div>
+            </div>
+        </div>
+    
+        <!-- AREA KONTEN -->
+        <div class="content-area">
+            <!-- SIDEBAR KIRI -->
+            <div class="sidebar">
+                <!-- MOBILE: Open Menu (visible on small screens only) -->
+                <details class="mobile-menu">
+                  <summary>OPEN MENU ▼</summary>
+                  <div class="mobile-nav">
+                    <a href="#home" class="mobile-link">HOME</a>
+                    <a href="#projects" class="mobile-link">LIST PROJECTS</a>
+                    <a href="#publications" class="mobile-link">PUBLIKASI</a>
+                    <a href="#activities" class="mobile-link">SEMINAR &amp; WEBINAR</a>
+                    <a href="#progress" class="mobile-link">PROGRESS</a>
+                    <a href="#contacts" class="mobile-link">CONTACTS</a>
+                  </div>
+                </details>
+
+                <!-- DESKTOP NAV (tetap ada untuk layar lebar) -->
+                <div class="nav-blue desktop-only">
+                    <!-- BOX HITAM (SVG) -->
+                    <div class="nav-header">
+                        <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/black_box.gif" alt="Navigation Header">
+                    </div>
+                    <div class="nav-body">
+                        <!-- DESKRIPSI SINGKAT -->
+                        <div class="nav-desc">
+                            Web portofolio dengan tema 90–2000s,<br>
+                            dibuat dengan bahasa pemrograman html😌
+                        </div>
+                        <!-- TOMBOL NAVIGASI -->
+                        <div class="nav-buttons">
+                            <a href="#home" class="nav-btn">HOME</a>
+                            <a href="#projects" class="nav-btn">LIST PROJECTS</a>
+                            <a href="#publications" class="nav-btn">PUBLIKASI</a>
+                            <a href="#activities" class="nav-btn">KEGIATAN</a>
+                            <a href="#progress" class="nav-btn">PROGRESS</a>
+                            <a href="#contacts" class="nav-btn">CONTACTS</a>
+                        </div>
+                        <!-- PANEL BAWAH (desktop only) -->
+                        <div class="nav-footer">
+                            <span class="warn blink-soft">⚠</span>
+                            <img class="uc-svg" src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/under_construction.gif" alt="UNDER CONSTRUCTION">
+                            <span class="warn blink-soft">⚠</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KONTEN PUTIH -->
+            <div class="main-content">
+                <div id="home" class="home-section">
+                    <h1 class="home-title">Hai!, saya Ilyasa Alvirgia Ikram</h1>
+                    <div class="home-divider">
+                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/divider.gif" alt="divider">
+                    </div>
+                    <div class="home-image">      
+                        <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/anim.gif" alt="animasi">    
+                    </div>    
+                    <div class="home-text">      
+                        <p>        
+                            Seorang yang memiliki minat dan pengalaman dalam bidang komputer,        
+                            seperti melakukan beberapa experiment menggunakan linux, membangun        
+                            dan mengelola sebuah server maupun jaringan, melakukan pentesting        
+                            dengan beberapa tools,      
+                        </p>      
+                        <p>
+                            Selain itu juga saya menyukai design grafis, seperti membuat poster,
+                            mengedit video dan foto, dan saya juga memiliki minat dan pengalaman
+                            dalam bidang Internet Of Think seperti membuat beberapa project iot
+                            dengan arduino, esp8622, maupun dengan Android.      
+                        </p>    
+                        <p>
+                            Saya juga berbagi pengetahuan melalui penulisan buku, seminar,
+                            dan webinar seputar teknologi.
+                            <a href="#publications">Lihat publikasi</a> dan
+                            <a href="#activities">kegiatan berbagi ilmu saya</a>.
+                        </p>
+                    </div>  
+                </div>
+                <!-- ================= LIST PROJECTS ================= -->
+                <div id="projects" class="projects-section">
+
+                    <!-- TITLE BAR -->
+                    <div class="projects-title">    
+                        // LIST PROJECTS \\  
+                    </div>
+                    <!-- GRID -->  
+                    <div class="projects-grid">    
+                        <!-- CARD 1 -->    
+                        <a href="https://ilyasaikram.my.id/wiki" target="_blank" class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/MediaWiki_logo_1.svg" class="project-icon bounce">      
+                            <div class="project-text inline-flex">
+                                <span>Ilyasaikram.my.id/wiki</span>
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/globe.gif" class="inline-icon" alt="link">
+                            </div>   
+                        </a>                            
+                        <!-- CARD 2 -->
+                        <a href="https://github.com/ilyasaikram/URL-Based-Minimal-Text-Editor" target="_blank" class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/Notepad_Windows_3.svg" class="project-icon bounce">      
+                            <div class="project-text inline-flex">
+                                <span>Ilyasaikram.my.id/note</span>
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/globe.gif" class="inline-icon" alt="link">
+                            </div>   
+                        </a>    
+                        <!-- CARD 3 -->    
+                        <a href="https://ilyasaikram.my.id/wiki/index.php/Eksperimen_OpenBot:_Memanfaatkan_Android_Rusak_Jadi_Robot_RC" target="_blank" class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/diy.gif" class="project-icon bounce">      
+                            <div class="project-text">        
+                                OpenBot Android Bekas<br>(On Wiki)      
+                            </div>    
+                        </a>
+                        <!-- CARD 4 -->
+                        <a href="https://github.com/ilyasaikram/Konversi-PDF-OCR" target="_blank" class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/pdf.gif" class="project-icon bounce">      
+                            <div class="project-text">        
+                                PDF to Text OCR<br>(On GitHub)      
+                            </div>
+                        </a>    
+                        <!-- CARD 5 -->    
+                        <a class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/Youtube.gif" class="project-icon bounce">      
+                            <!--img src="https://raw.githubusercontent.com/TheFahmi/imphnen/refs/heads/master/public/images/under_construction.svg" class="uc-svg-project" alt="UNDER CONSTRUCTION"-->
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/under_construction.gif" class="uc-svg-project" alt="UNDER CONSTRUCTION">
+    
+                        </a>    
+                        <!-- CARD 6 -->    
+                        <a class="project-card">      
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/tv.gif" class="project-icon bounce">      
+                            <!--img src="https://raw.githubusercontent.com/TheFahmi/imphnen/refs/heads/master/public/images/under_construction.svg" class="uc-svg-project" alt="UNDER CONSTRUCTION"-->
+                            <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/under_construction.gif" class="uc-svg-project" alt="UNDER CONSTRUCTION">
+                        </a>  
+                    </div>
+                </div>
+                <!-- ================= PUBLIKASI ================= -->
+                <section id="publications" class="showcase-panel" aria-labelledby="publications-title">
+                    <h2 id="publications-title" class="showcase-title">// PUBLIKASI \\</h2>
+                    <article class="book-feature">
+                        <a class="book-cover-link" href="https://intechpress.itts.ac.id/2026/10/05/pengantar-keamanan-informasi-untuk-pemula/" target="_blank" rel="noopener noreferrer">
+                            <img class="book-cover" src="https://intechpress.itts.ac.id/wp-content/uploads/2026/10/Cover-1.png" alt="Sampul buku Pengantar Keamanan Informasi untuk Pemula" loading="lazy">
+                        </a>
+                        <div class="book-details">
+                            <span class="showcase-label">PENULIS BERSAMA / 2026</span>
+                            <h3>Pengantar Keamanan Informasi untuk Pemula</h3>
+                            <p class="book-subtitle">Konsep dan Praktik Klasifikasi Data Rahasia</p>
+                            <p>Buku pengantar untuk memahami dasar keamanan informasi, klasifikasi data,
+                                dan penerapannya dalam kehidupan sehari-hari.</p>
+                            <dl class="book-meta">
+                                <dt>Penulis</dt>
+                                <dd>Ilyasa Ikram, Anas Nasrulloh, Onno W. Purbo, dan Ibnu Mas’ud</dd>
+                                <dt>Penerbit</dt>
+                                <dd>InTech Press · 2026</dd>
+                                <dt>Format</dt>
+                                <dd>PDF · vi, 374 halaman · Bahasa Indonesia</dd>
+                            </dl>
+                            <a class="showcase-link" href="https://intechpress.itts.ac.id/2026/10/05/pengantar-keamanan-informasi-untuk-pemula/" target="_blank" rel="noopener noreferrer">Lihat buku di InTech Press ↗</a>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- ================= SEMINAR & WEBINAR ================= -->
+                <section id="activities" class="showcase-panel" aria-labelledby="activities-title">
+                    <h2 id="activities-title" class="showcase-title">// SEMINAR &amp; WEBINAR \\</h2>
+                    <p class="showcase-intro">Catatan berbagi ilmu, belajar bersama, dan mengenalkan teknologi kepada pelajar.</p>
+                    <div class="activities-grid">
+                        <article class="activity-card">
+                            <div class="activity-bar">01 / WORKSHOP</div>
+                            <div class="activity-body">
+                                <span class="showcase-label">PEMATERI</span>
+                                <h3>Cyber Security: Praktik Dasar Ethical Hacking</h3>
+                                <p class="activity-place">BimaKara · SMK Negeri 6 Kota Tangerang Selatan</p>
+                                <p>Berbagi dasar cybersecurity, keamanan aplikasi web, serta etika pengujian
+                                    keamanan bersama Muhammad Reza Pramana, dengan praktik di lingkungan laboratorium.</p>
+                                <div class="activity-links">
+                                    <a class="showcase-link" href="https://www.linkedin.com/posts/bimakara_bimakara-cybersecurity-ethicalhacking-activity-7474083383753678848-izur" target="_blank" rel="noopener noreferrer">Dokumentasi LinkedIn ↗</a>
+                                    <a href="https://x.com/onnowpurbo/status/2069150554090319946" target="_blank" rel="noopener noreferrer">Dibagikan oleh Onno W. Purbo di X ↗</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="activity-card">
+                            <div class="activity-bar">02 / WEBINAR</div>
+                            <div class="activity-body">
+                                <span class="showcase-label">PEMATERI</span>
+                                <h3>Menggali Ilmu Sistem Operasi: Dari Teori Menuju Implementasi Nyata</h3>
+                                <p class="activity-place">BimaKara · SMA Negeri 1 Majalaya · Zoom</p>
+                                <p>Mengenalkan konsep sistem operasi dan praktik instalasi Linux Debian melalui
+                                    Windows Subsystem for Linux (WSL) kepada siswa kelas X, bersama Awal Ridho Aliamsyah.</p>
+                                <div class="activity-links">
+                                    <a class="showcase-link" href="https://www.linkedin.com/posts/bimakara_webinar-pendidikan-teknologi-activity-7432275873522855936-rh0m" target="_blank" rel="noopener noreferrer">Dokumentasi LinkedIn ↗</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="activity-card">
+                            <div class="activity-bar">03 / WEBINAR</div>
+                            <div class="activity-body">
+                                <span class="showcase-label">MODERATOR</span>
+                                <h3>Blockchain dan Cryptocurrency: Konsep, Nilai, dan Praktiknya</h3>
+                                <p class="activity-place">Institut Teknologi Tangerang Selatan · <time datetime="2026-03-01">1 Maret 2026</time> · Online</p>
+                                <p>Menjadi moderator webinar bersama Abdul Aziz sebagai pemateri,
+                                    membahas konsep dasar, nilai, dan penerapan blockchain serta cryptocurrency.</p>
+                                <div class="activity-links">
+                                    <a class="showcase-link" href="https://www.instagram.com/p/DU5XP3pE1fZ/" target="_blank" rel="noopener noreferrer">Publikasi Instagram ITTS ↗</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <aside class="activity-note" aria-label="Dokumentasi tambahan">
+                        <strong>ARSIP KEGIATAN /</strong>
+                        Dokumentasi tambahan kegiatan seminar:
+                        <a href="https://x.com/uculan/status/2122182744356905171" target="_blank" rel="noopener noreferrer">lihat postingan @uculan di X ↗</a>
+                    </aside>
+                </section>
+
+                <!-- ================= PROGRESS ================= -->
+                <div id="progress" class="progress-panel">  
+                    <div class="progress-title">  
+                        // PROGRESS \\  
+                    </div>  
+                    <div class="progress-content progress-text">    
+                        <p>Sedang belajar/berencana untuk mempelajari:</p>    
+                        <ul class="progress-list">      
+                            <li>AI/ML dengan Python dan Orange Data Mining</li>      
+                            <li>Network Cyber Security</li>      
+                            <li>Modifikasi Sistem Operasi Android</li>      
+                            <li>Pengumpulan dataset dengan sensor IOT</li>      
+                            <li>Editing Video untuk dokumentasi beberapa projek</li>    
+                        </ul>  
+                    </div>
+                    <div class="progress-title">    
+                        // UPDATE TERKINI 😌 \\
+                    </div>
+                    <div class="progress-content progress-text">    
+                        <ul class="progress-list">      
+                            <li><span class="date">23/08/1996</span> - Project OpenBot "ala-ala" Selesai</li>      
+                            <li><span class="date">17/12/1997</span> - MediaWiki Pribadi diluncurkan</li>      
+                            <li><span class="date">25/12/1997</span> - Update tampilan MediaWiki untuk mobile</li>      
+                            <li><div class="progress-porto"><span class="date">30/01/1998</span> - Website Portofolio diluncurkan <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/new.gif" class="new-progress-porto" alt="NEW"></div></li> <!--img src="https://raw.githubusercontent.com/TheFahmi/imphnen/refs/heads/master/public/images/new.svg" class="new-progress-porto" alt="NEW"></div></li-->     
+                        </ul>
+
+                        <div class="coming-soon">
+                            <p><span class="soon">COMING SOON</span> - Update materi di MediaWiki</p>
+                            <p><span class="soon">COMING SOON</span> - Video Dokumentasi di YouTube</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- ================= CONTACTS ================= -->                
+                <div id="contacts" class="contacts-panel"> 
+                        <div class="contact-title">// CONTACTS \\</div>
+                        <div class="contact-list">
+                            <div class="contact-row gmail">
+                                <div class="contact-left">
+                                    <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/gmail.svg" alt="Gmail">
+                                    <span>ilyasaikram@gmail.com</span>
+                                </div>
+                                <a href="mailto:ilyasaikram@gmail.com" class="contact-btn">Gmail</a>
+                            </div>
+
+                            <div class="contact-row whatsapp">
+                                <div class="contact-left">
+                                    <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/whatsapp.svg" alt="WhatsApp">
+                                    <span>wa.me/6285156426368</span>
+                                </div>
+                                <a href="https://wa.me/6285156426368" target="_blank" class="contact-btn">
+                                    WhatsApp
+                                </a>
+                            </div>
+
+                            <div class="contact-row discord">
+                                <div class="contact-left">
+                                    <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/discord.svg" alt="Discord">
+                                    <span>discord.com/users/ilyasa.ikram5170</span>
+                                </div>
+                                <a href="https://discord.com/users/ilyasa.ikram5170" target="_blank" class="contact-btn">
+                                    Discord
+                                </a>
+                            </div>
+                        </div>
+                    <section class="section">
+                        <div class="contact-title">// SOCIAL MEDIA \\</div>
+                        <div class="social-grid">
+                            <a href="https://www.facebook.com/ilyasa.ikram.3" class="social-card facebook">
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/facebook.svg">
+                                <span class="fesnuk">Fesnuk 🥰</span>
+                            </a>
+                            <a href="https://www.instagram.com/ilyasaikram/" class="social-card instagram">
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/instagram.svg">
+                                <span class="ig">ig 📸</span>
+                            </a>
+                            <a href="https://www.youtube.com/@ilik_aja" class="social-card youtube">
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/youtube.svg">
+                                <span class="yutup">Yutub 🎥</span>
+                            </a>
+                            <a href="https://github.com/ilyasaikram" target="_blank" class="social-card github">
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/github.svg">
+                                <span class="guthib">guthib.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ilyasa-ikram" class="social-cardl linkedin">
+                                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/linkedin.svg">
+                                <span class="linkedin">LinkedIn 😐</span>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+        </div>
+        <div class="bottom-retro">
+            <div class="bottom-divider">
+                <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/divider.gif" alt="divider stars">
+            </div>
+            <div class="bottom-marquee">
+                <div class="marquee-track">
+                    Website ini dibuat dengan bantuan dari beberapa LLM — Hidup VibeCoding !
+                </div>
+            </div>
+            <!-- Credit box -->
+            <div class="bottom-credit">
+                <p>
+                    /* Website ini terinspirasi dari Repository github */<br>
+                    /* <a href="https://github.com/TheFahmi/imphnen" target="_blank" rel="noopener noreferrer" class="retro-link" > https://github.com/TheFahmi/imphnen </a> */
+                </p>
+            </div>
+            <!-- Footer text -->
+            <div class="bottom-footer-text">
+                Dibuat dengan full skill VibeCoding 😅<br>
+                Best viewed in Netscape Navigator 4.0<br><br>
+                © 1998–2026 ALL RIGHT RESERVED
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- LOADING SPLASH --
+<div id="loading-screen">
+  <div class="scanlines"></div>
+
+  <div class="loading-box">
+    <h1 class="logo rainbow-text">IMPHNEN.DEV</h1>
+    <p class="tagline">
+      Ingin Menjadi Programmer Handal Namun Enggan Ngoding
+    </p>
+    <p class="version">Versi 1.0 - Dibuat dengan HTML</p>
+
+    <div class="progress-info">
+      <span id="loading-text">Initializing...</span>
+      <span id="loading-percent">0%</span>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progress-fill"></div>
+    </div>
+
+    <div class="loading-footer">
+      <img src="https://raw.githubusercontent.com/TheFahmi/imphnen/refs/heads/master/public/images/computer.svg" class="bounce" />
+      <div class="footer-text">
+        <p class="blink">Please Wait...</p>
+        <p>© 1998 IMPHNEN.DEV</p>
+        <p class="danger">DO NOT TURN OFF YOUR COMPUTER</p>
+      </div>
+      <img src="https://raw.githubusercontent.com/TheFahmi/imphnen/refs/heads/master/public/images/floppy.svg" class="spin" />
+    </div>
+  </div>
+
+  <div class="bottom-text">
+    Best viewed with Netscape Navigator 4.0<br>
+    Resolution: 800x600
+  </div>
+</div>
+<--script src="loading.js"></script-->
+
+<div id="loading-screen">
+  <div class="scanlines"></div>
+
+  <div class="loading-box">
+    <h1 class="logo">ILYASAIKRAM.MY.ID</h1>
+    <p class="tagline">Website portofolio dengan tema 90-2000s</p>
+    <p class="version">Versi 1.0 - Dibuat dengan HTML</p>
+
+    <div class="progress-info">
+      <span id="loading-text">Initializing...</span>
+      <span id="loading-percent">0%</span>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progress-fill"></div>
+    </div>
+
+    <div class="loading-footer">
+      <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/computer.gif" class="bounce2" />
+      <div class="footer-text">
+        <p class="blink2">Please Wait...</p>
+        <p> ©1998–2026 ALL RIGHT RESERVED</p>
+        <p class="danger">DO NOT TURN OFF YOUR COMPUTER</p>
+      </div>
+      <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/globe.gif" class="spin" />
+    </div>
+  </div>
+
+  <div class="bottom-text">
+    <p>Best viewed with Netscape Navigator 4.0</p>
+    <p>Resolution: 800x600</p>
+  </div>
+  <div class="click-text">
+    <span>Click anywhere for next and sound 🔊🎵</span>
+    <img src="https://raw.githubusercontent.com/ilyasaikram/web-porto-90s/refs/heads/main/images/click.gif" class="click-icon">
+  </div>   
+  </div>
+</div>
+<script src="sound.js"></script>
+<script src="loading.js"></script>
+
+<!-- SCROLL TOP BUTTON -->
+<button id="scrollTopBtn" title="Back to Top">
+  <span class="arrow">▲</span><br>
+  <span class="text">TOP</span>
+</button>
+
+<!-- CUSTOM CURSOR -->
+<div id="custom-cursor">
+  <svg viewBox="0 0 24 24">
+    <path d="M5,3 L19,12 L5,21 L5,3" />
+  </svg>
+</div>
+
+<!-- CONTAINER EFFECT -->
+<div id="cursor-effects"></div>
+<script src="cursor.js"></script>
+<script src="idle-character.js"></script>
+</body>
+</html>
