@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/wiki",
+      "destination": "https://wiki-origin.ilyasaikram.my.id/wiki"
+    },
+    {
+      "source": "/wiki/:path*",
+      "destination": "https://wiki-origin.ilyasaikram.my.id/wiki/:path*"
+    }
+  ]
+}
