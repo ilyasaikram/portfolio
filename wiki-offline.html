@@ -150,7 +150,11 @@
     // Path relatif root, tanpa garis miring di depan.
     const MUSIC_FILE = "Audio/gawr-gura-loading.mp3";
     const localPreview = !["http:", "https:"].includes(location.protocol);
-    const assetUrl = path => localPreview ? path : "/" + path;
+    // Ubah bagian ini di dalam <script> wiki-offline.html:
+    const SITE_ORIGIN = "https://ilyasaikram.my.id";
+    const assetUrl = path => localPreview ? path : `${SITE_ORIGIN}/${path}`;
+
+    //const assetUrl = path => localPreview ? path : "/" + path;
     let letterIndex = 0;
     document.querySelectorAll(".word").forEach(word => {
       const letters = Array.from(word.textContent, character => {
